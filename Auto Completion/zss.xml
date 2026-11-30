@@ -1150,6 +1150,7 @@ priority, shaketime, sparkx, sparky;
 		</KeyWord>
 		<KeyWord name="inCustomAnim"/>
 		<KeyWord name="inCustomState"/>
+		<KeyWord name="inRunState"/>
 		<KeyWord name="index"/>
 		<KeyWord name="inDialogue"/>
 		<KeyWord name="inputTime" func="yes">
